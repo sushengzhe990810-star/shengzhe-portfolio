@@ -3,19 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <title>Personal Portfolio</title>
 </head>
 <body>
+    <!-- Hero Section -->
     <header>
         <h1>Welcome to My Portfolio</h1>
+        <p>I am a passionate web developer.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
     </header>
-    <main>
-        <section>
-            <h2>Projects</h2>
-            <p>Check out my projects below.</p>
-        </section>
-    </main>
-    <script src="script.js"></script>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Brief description about yourself, your background, and what you do.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>JavaScript</li>
+            <li>HTML & CSS</li>
+            <li>React</li>
+            <li>Node.js</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project">
+            <h3>Project Title</h3>
+            <p>A brief description of the project.</p>
+            <a href="#">View Project</a>
+        </div>
+        <!-- More projects can be added similarly -->
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>© 2026 My Professional Portfolio</p>
+    </footer>
 </body>
 </html>
